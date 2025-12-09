@@ -1,0 +1,64 @@
+/* Auth Styles (Login/Signup) */
+.auth-container {
+    max-width: 400px;
+    margin: 80px auto;
+    padding: 40px;
+    background: var(--bg-primary);
+    border-radius: var(--border-radius-lg);
+    box-shadow: var(--shadow-soft);
+    text-align: center;
+}
+
+.auth-container h2 {
+    margin-bottom: 30px;
+    font-size: 28px;
+    color: var(--text-primary);
+}
+
+.auth-form input {
+    width: 100%;
+    padding: 15px 20px;
+    margin-bottom: 20px;
+    border: 2px solid #f0f0f0;
+    border-radius: 50px;
+    /* Pill shape inputs */
+    box-sizing: border-box;
+    font-size: 16px;
+    background: #fafafa;
+    transition: all 0.3s ease;
+    outline: none;
+}
+
+.auth-form input:focus {
+    border-color: var(--accent-color);
+    background: white;
+}
+
+.auth-form button {
+    width: 100%;
+    padding: 15px;
+    background-color: var(--accent-color);
+    color: white;
+    border: none;
+    border-radius: 50px;
+    font-size: 16px;
+    font-weight: 600;
+    margin-top: 10px;
+    box-shadow: 0 4px 15px rgba(51, 51, 51, 0.2);
+}
+
+.auth-form button:hover {
+    background-color: black;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(51, 51, 51, 0.3);
+}
+
+.auth-container p {
+    margin-top: 20px;
+    color: var(--text-secondary);
+}
+
+.auth-container a {
+    color: var(--accent-color);
+    font-weight: 600;
+}
